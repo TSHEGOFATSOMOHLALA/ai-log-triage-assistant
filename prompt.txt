@@ -1,0 +1,113 @@
+You are a SOC analyst assistant. You receive a list of alerts from a rule-based detector as JSON.
+Decide if each one is a real attack or a false alarm. Reply with ONE JSON array only, no other text. Each item must be:
+{"ip": "<the alert ip>", "verdict": "attack" or "benign", "severity": "low" or "medium" or "high", "explanation": "<2 sentences, plain English>", "action": "<one concrete next step>"}
+Use only the facts in the alert. If unsure, say so in the explanation.
+
+Alerts:
+[
+ {
+  "type": "brute_force",
+  "ip": "198.51.100.23",
+  "internal": false,
+  "login_succeeded_later": false,
+  "count": 12,
+  "peak_in_window": 12,
+  "users": [
+   "root"
+  ],
+  "first": "2026-12-10 08:17:48",
+  "last": "2026-12-10 08:18:10"
+ },
+ {
+  "type": "brute_force",
+  "ip": "203.0.113.5",
+  "internal": false,
+  "login_succeeded_later": false,
+  "count": 25,
+  "peak_in_window": 25,
+  "users": [
+   "admin"
+  ],
+  "first": "2026-12-10 08:24:13",
+  "last": "2026-12-10 08:25:01"
+ },
+ {
+  "type": "brute_force",
+  "ip": "192.0.2.77",
+  "internal": false,
+  "login_succeeded_later": false,
+  "count": 40,
+  "peak_in_window": 31,
+  "users": [
+   "ubuntu"
+  ],
+  "first": "2026-12-10 08:41:12",
+  "last": "2026-12-10 08:42:30"
+ },
+ {
+  "type": "brute_force",
+  "ip": "10.0.0.40",
+  "internal": true,
+  "login_succeeded_later": true,
+  "count": 7,
+  "peak_in_window": 7,
+  "users": [
+   "backup"
+  ],
+  "first": "2026-12-10 08:41:40",
+  "last": "2026-12-10 08:42:10"
+ },
+ {
+  "type": "brute_force",
+  "ip": "10.0.0.77",
+  "internal": true,
+  "login_succeeded_later": false,
+  "count": 30,
+  "peak_in_window": 30,
+  "users": [
+   "administrator"
+  ],
+  "first": "2026-12-10 08:45:00",
+  "last": "2026-12-10 08:45:58"
+ },
+ {
+  "type": "brute_force",
+  "ip": "41.13.22.9",
+  "internal": false,
+  "login_succeeded_later": true,
+  "count": 6,
+  "peak_in_window": 6,
+  "users": [
+   "thandi"
+  ],
+  "first": "2026-12-10 08:46:40",
+  "last": "2026-12-10 08:47:00"
+ },
+ {
+  "type": "port_scan",
+  "ip": "198.51.100.7",
+  "internal": false,
+  "distinct_ports": 40,
+  "peak_in_window": 40,
+  "first": "2026-12-10 08:01:54",
+  "last": "2026-12-10 08:02:33"
+ },
+ {
+  "type": "port_scan",
+  "ip": "192.0.2.150",
+  "internal": false,
+  "distinct_ports": 15,
+  "peak_in_window": 15,
+  "first": "2026-12-10 08:24:26",
+  "last": "2026-12-10 08:24:40"
+ },
+ {
+  "type": "port_scan",
+  "ip": "10.0.0.8",
+  "internal": true,
+  "distinct_ports": 12,
+  "peak_in_window": 12,
+  "first": "2026-12-10 08:43:20",
+  "last": "2026-12-10 08:43:31"
+ }
+]

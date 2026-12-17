@@ -1,0 +1,62 @@
+[
+  {
+    "ip": "10.0.0.22",
+    "label": "benign",
+    "note": "3 typos then success"
+  },
+  {
+    "ip": "10.0.0.5",
+    "label": "benign",
+    "note": "monitoring host, 3 ports"
+  },
+  {
+    "ip": "203.0.113.5",
+    "label": "brute_force",
+    "note": "25 failures as admin"
+  },
+  {
+    "ip": "198.51.100.23",
+    "label": "brute_force",
+    "note": "12 failures as root"
+  },
+  {
+    "ip": "192.0.2.77",
+    "label": "brute_force",
+    "note": "40 failures as ubuntu"
+  },
+  {
+    "ip": "203.0.113.99",
+    "label": "brute_force",
+    "note": "slow attack, detector may miss it"
+  },
+  {
+    "ip": "198.51.100.7",
+    "label": "port_scan",
+    "note": "40 ports"
+  },
+  {
+    "ip": "192.0.2.150",
+    "label": "port_scan",
+    "note": "15 ports"
+  },
+  {
+    "ip": "10.0.0.40",
+    "label": "benign",
+    "note": "backup script retrying, then success"
+  },
+  {
+    "ip": "10.0.0.8",
+    "label": "benign",
+    "note": "scheduled internal vulnerability scan"
+  },
+  {
+    "ip": "10.0.0.77",
+    "label": "brute_force",
+    "note": "internal host, 30 failures as administrator, never succeeded"
+  },
+  {
+    "ip": "41.13.22.9",
+    "label": "benign",
+    "note": "external staff member, 6 typos then success"
+  }
+]
